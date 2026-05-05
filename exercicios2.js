@@ -1,4 +1,4 @@
-const menu = 9;
+const menu = 10;
 
 switch (menu) {
     case 1:
@@ -167,4 +167,22 @@ function ex9() {
         conjunto.add(numero);
     }
     console.log(conjunto);
+}
+
+//-------------------------------
+function ex10() {
+    const frase = "Brawl Stars"; 
+    const contagem = {};
+
+    for (const char of frase) {
+        if (char === " ") continue; 
+
+        if (contagem[char]) {
+            contagem[char]++;
+        } else {
+            contagem[char] = 1;
+        }
+    }
+
+    console.log(contagem);
 }
